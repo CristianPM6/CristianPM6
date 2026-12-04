@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Cristian David Pimienta Martelo!
+# 👋 Hi, I'm Cristian Pimienta!
 
 ### 📊 Data Analyst | Industrial Engineer | Data-Driven Decision Making
 
